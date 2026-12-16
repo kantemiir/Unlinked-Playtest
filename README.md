@@ -6,9 +6,11 @@
 
 **Напарник отключился посреди боя? Пробейся к нему и сделай рывок прямо сквозь него.** Так ты вернёшь его в строй. А пока он на ногах, тот же рывок запускает совместную атаку.
 
-[**Скачать «Вне сети» для Windows x64 · ZIP, 47 МБ**](https://github.com/kantemiir/Unlinked-Playtest/releases/download/test-2026-12-16/Unlinked-2026-12-16-win64.zip)
+[**Скачать «Вне сети» · 3D · Windows x64 · ZIP, 47 МБ**](https://github.com/kantemiir/Unlinked-Playtest/releases/download/test-2026-12-16/Unlinked-2026-12-16-win64.zip)
 
-Распакуй архив целиком и запусти **Unlinked.exe**. Файл **Unlinked.pck** оставь рядом. Устанавливать Godot не нужно.
+[**Скачать «Вне сети» · 2D · Windows x64 · ZIP, 42 МБ**](https://github.com/kantemiir/Unlinked-Playtest/releases/download/test-2d-2026-12-15/Unlinked-2D-2026-12-15-win64.zip)
+
+Распакуй архив целиком. Для 3D запусти **Unlinked.exe**, для 2D — **Unlinked2D.exe**. Оставь файл **.pck** рядом с игрой. Устанавливать Godot не нужно.
 
 [Рассказать о забеге](https://github.com/kantemiir/Unlinked-Playtest/issues/new?template=playtest.md) · [Сообщить об ошибке](https://github.com/kantemiir/Unlinked-Playtest/issues/new?template=bug.md)
 
@@ -55,6 +57,14 @@
 | Esc | Пауза |
 
 ![Брезент у костра и жестяные бирки главного меню](media/menu.png)
+
+## Вне сети · Пиксельная Свалка
+
+Так выглядел сектор 04 до перехода в 3D. В архивной версии от 15 декабря ты начнёшь забег за напарника. Найди отключённого Брезента и верни его в строй.
+
+[![Обод во дворе Свалки в 2D](media/svalka2d.png)](https://github.com/kantemiir/Unlinked-Playtest/releases/download/test-2d-2026-12-15/Unlinked-2D-2026-12-15-win64.zip)
+
+[**Скачать 2D-версию**](https://github.com/kantemiir/Unlinked-Playtest/releases/download/test-2d-2026-12-15/Unlinked-2D-2026-12-15-win64.zip)
 
 ## Как прошёл твой забег?
 
